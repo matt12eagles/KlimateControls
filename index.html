@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klimate Control heating and cooling</title>
+<meta name="claude:search" content="A one-page website for an owner-operated heating, cooling and water heater contractor. Visitors schedule a repair or request an install quote, see the systems serviced, browse photos of recent installs and the branded van, and send a service request. Formal navy and white layout with orange and blue accents from the company logo.">
+<meta name="description" content="Owner-operated HVAC with 21 years in the trade. Repairs and installs for gas furnaces, oil, boilers, heat pumps, geothermal, ductless mini-splits, central AC and water heaters in Montgomery, Upper Bucks and Lehigh counties, PA. Text or call (215) 813-8345.">
+<link rel="icon" href="images/emblem.png">
+<link rel="canonical" href="https://www.klimatecontrols.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HVACBusiness","name":"Klimate Control","legalName":"KLimate Control LLC","url":"https://www.klimatecontrols.com","logo":"https://www.klimatecontrols.com/images/logo-full.jpg","image":"https://www.klimatecontrols.com/images/photos/truck.jpg","email":"keithlinde@klimatecontrols.com","telephone":"+1-215-813-8345","founder":{"@type":"Person","name":"Keith Linde"},"sameAs":["https://instagram.com/klimatecontrolllc"],"address":{"@type":"PostalAddress","addressLocality":"East Greenville","addressRegion":"PA","postalCode":"18041","addressCountry":"US"},"areaServed":["Montgomery County PA","Upper Bucks County PA","Lehigh County PA"]}
+</script>
+<style>
+:root{color-scheme:light dark;
+--paper:light-dark(#ffffff,#0b1629);--alt:light-dark(#f2f4f7,#101f38);--ink:light-dark(#0e1f3d,#e9eef7);--mute:light-dark(#53627a,#a3b0c6);
+--rule:light-dark(#d9dee6,#24365a);--navy:#0e1f3d;--orange:#e8591f;--blue:#2b6be0;--link:light-dark(#1f56c0,#8db3ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;font-weight:700;line-height:1.08;margin:0 0 .45em}
+h1{font-size:clamp(38px,5vw,60px)}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:22px;font-weight:600;line-height:1.2}
+p{margin:0 0 1em;max-width:64ch}
+a{color:var(--link)}
+img{max-width:100%;display:block}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lede{font-size:19px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:4px;font:600 17px Barlow,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.solid{background:var(--orange);color:#fff}
+.solid:hover{background:#c94812}
+.line{border-color:currentColor;color:var(--ink)}
+.line:hover{background:var(--alt)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+.draft{background:#fff3c4;color:#3d2e00;font-size:15px;padding:8px max(5vw,16px);text-align:center;margin:0;max-width:none}
+
+.util{background:var(--navy);color:#c6d0e2;font-size:15px}
+.util .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;padding:8px max(5vw,16px)}
+.util a{color:#fff;text-decoration:none;font-weight:600}
+
+header{position:sticky;top:0;z-index:5;background:#fff;color:#0e1f3d;border-bottom:1px solid #d9dee6}
+header .wrap{display:flex;align-items:center;gap:12px 32px;padding:10px max(5vw,16px)}
+header img{height:62px;width:auto}
+nav{display:flex;gap:26px;margin-left:auto;font-weight:500}
+nav a{color:#0e1f3d;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header .btn{min-height:46px}
+@media(max-width:900px){nav{display:none}header .btn{margin-left:auto}}
+@media(max-width:440px){header img{height:46px}header .btn{padding:0 14px;font-size:16px}}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;background:var(--paper)}
+.hero .copy{padding:clamp(48px,6vw,96px) clamp(24px,4vw,64px) clamp(48px,6vw,96px) max(5vw,16px);align-self:center;max-width:640px;justify-self:end}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 18px}
+.hero .phone{font-size:17px;color:var(--mute);margin:0}
+.hero .phone a{font-weight:600;color:var(--ink);text-decoration:none}
+.hero figure{margin:0;position:relative;min-height:340px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:25% 55%}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .copy{justify-self:start;padding-right:max(5vw,16px)}.hero figure{min-height:0;aspect-ratio:3/2}}
+
+.creds{background:var(--navy);color:#fff;padding:clamp(24px,3vw,36px) max(5vw,16px)}
+.creds ul{list-style:none;margin:0 auto;padding:0;max-width:1200px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.creds li{border-left:3px solid var(--orange);padding-left:14px;line-height:1.3;color:#c6d0e2;font-size:15px}
+.creds li:nth-child(even){border-color:var(--blue)}
+.creds b{display:block;font:600 21px "Barlow Semi Condensed",sans-serif;color:#fff;margin-bottom:2px}
+@media(max-width:900px){.creds ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--rule);border:1px solid var(--rule);margin-top:36px}
+.two > div{background:var(--paper);padding:clamp(24px,3vw,40px)}
+.two ul{padding-left:20px;margin:0 0 24px;color:var(--mute)}
+.two li{margin:6px 0}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+
+.systems{background:var(--alt)}
+.sys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;margin-top:32px;border-top:2px solid var(--ink)}
+.sys div{padding:20px 0;border-bottom:1px solid var(--rule)}
+.sys h3{margin:0 0 4px}
+.sys p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:900px){.sys{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sys{grid-template-columns:minmax(0,1fr)}}
+
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(180px,20vw,260px);gap:12px;margin-top:32px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:4px;background:var(--alt)}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 10px;color:#fff;font-size:15px;font-weight:500;background:linear-gradient(transparent,#0e1f3dd9)}
+.gallery .tall{grid-row:span 2}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(170px,44vw,300px)}.gallery .tall{grid-row:auto}}
+
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.about figure{margin:0}
+.about figure img{border-radius:4px;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.about figcaption{font-size:15px;color:var(--mute);margin-top:8px}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.sign{font:600 20px "Barlow Semi Condensed",sans-serif;margin-top:8px}
+
+.area{background:var(--navy);color:#fff}
+.area p{color:#c6d0e2}
+.area .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
+@media(max-width:860px){.area .wrap{grid-template-columns:minmax(0,1fr)}}
+.towns{columns:3 8.5em;column-gap:24px;list-style:none;padding:0;margin:0}
+.towns li{padding:7px 0;border-bottom:1px solid #ffffff1f;break-inside:avoid}
+
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.big{display:inline-block;font:700 clamp(34px,4vw,46px)/1 "Barlow Semi Condensed",sans-serif;color:var(--ink);text-decoration:none;margin:4px 0 28px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px}
+dt{font-weight:600}dd{margin:0;color:var(--mute)}
+form{border:1px solid var(--rule);border-top:4px solid var(--navy);padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;background:var(--paper)}
+:root[data-theme=dark] form{border-top-color:var(--orange)}
+form .full{grid-column:1/-1}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+label{display:grid;gap:6px;font-weight:600;font-size:16px}
+input,select,textarea{font:16px Barlow,sans-serif;padding:12px;border:1px solid var(--rule);border-radius:4px;background:var(--paper);color:var(--ink);min-height:50px;width:100%}
+textarea{min-height:120px;resize:vertical}
+fieldset{border:0;padding:0;margin:0;display:flex;gap:10px;flex-wrap:wrap}
+legend{font-weight:600;font-size:16px;margin-bottom:6px;padding:0}
+.choice{display:flex;align-items:center;gap:8px;font-weight:500;border:1px solid var(--rule);border-radius:4px;padding:0 16px;min-height:48px;cursor:pointer}
+.choice input{width:18px;height:18px;min-height:0;margin:0;accent-color:var(--orange)}
+#status{margin:0;font-weight:600}
+
+footer{background:#081327;color:#a3b0c6;font-size:15px;padding:36px max(5vw,16px)}
+footer .wrap{display:flex;gap:12px 40px;flex-wrap:wrap;justify-content:space-between}
+footer b{color:#fff}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<p class="draft">Draft preview. Hours and the town list still need a final check. The form is not connected yet.</p>
+
+<div class="util">
+  <div class="wrap">
+    <span>Serving Montgomery, Upper Bucks and Lehigh counties</span>
+    <span><a href="sms:+12158138345">Text</a> or <a href="tel:+12158138345">call</a> (215) 813-8345</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#top" aria-label="Klimate Control home"><img src="images/logo.jpg" alt="Klimate Control: heating, cooling, water heaters" width="800" height="278"></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#systems">Systems</a>
+      <a href="#work">Our work</a>
+      <a href="#about">About</a>
+      <a href="#area">Service area</a>
+    </nav>
+    <a class="btn solid" href="#contact">Request service</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="copy">
+    <h1>Heating and cooling service from a technician with 21 years in the trade</h1>
+    <p class="lede">Klimate Control is owner-operated. Keith Linde repairs and installs furnaces, boilers, oil heat, heat pumps, geothermal, ductless and central air systems, and water heaters for homes across Montgomery, Upper Bucks and Lehigh counties.</p>
+    <div class="ctas">
+      <a class="btn solid" href="#contact" data-need="repair">Schedule a repair</a>
+      <a class="btn line" href="#contact" data-need="install">Get an install quote</a>
+    </div>
+    <p class="phone">Or text <a href="sms:+12158138345">(215) 813-8345</a></p>
+  </div>
+  <figure><img src="images/photos/truck.jpg" alt="White Klimate Control service van with the company logo and phone number" width="1800" height="1181"></figure>
+</section>
+
+<section class="creds" aria-label="Qualifications">
+  <ul>
+    <li><b>21 years</b>in the HVAC trade</li>
+    <li><b>EPA Universal</b>certified for refrigerants</li>
+    <li><b>PA HIC #PA232316</b>registered home improvement contractor</li>
+    <li><b>Owner-operated</b>the owner does the work</li>
+  </ul>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>Repairs and installations</h2>
+    <p class="lede">Whether something stopped working today or you're planning a replacement, you deal with the same experienced technician from the first call to the finished job.</p>
+    <div class="two">
+      <div>
+        <h3>Repair and service</h3>
+        <ul>
+          <li>No heat, no cooling or no hot water</li>
+          <li>Diagnosis and repair on all major brands</li>
+          <li>Refrigerant leak checks and recharges</li>
+          <li>Seasonal tune-ups for heating and cooling</li>
+        </ul>
+        <a class="btn solid" href="#contact" data-need="repair">Schedule a repair</a>
+      </div>
+      <div>
+        <h3>Replacement and installation</h3>
+        <ul>
+          <li>Equipment sized to your home, not guessed</li>
+          <li>Furnace, boiler, heat pump and AC replacements</li>
+          <li>Geothermal and ductless mini-split systems</li>
+          <li>Water heater replacements, tank and tankless</li>
+        </ul>
+        <a class="btn line" href="#contact" data-need="install">Get an install quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band systems" id="systems">
+  <div class="wrap">
+    <h2>Systems we work on</h2>
+    <div class="sys" id="sys"></div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <p class="lede">A few recent jobs from around the area.</p>
+    <div class="gallery">
+      <figure class="tall"><img src="images/photos/furnace.jpg" alt="High-efficiency gas furnace with white PVC venting in a basement" loading="lazy" width="1082" height="1400"><figcaption>Gas furnace installation</figcaption></figure>
+      <figure><img src="images/photos/ac-carrier.jpg" alt="New central air condenser on a pad beside a house" loading="lazy" width="1379" height="1400"><figcaption>Central AC installation</figcaption></figure>
+      <figure><img src="images/photos/minisplit.jpg" alt="Ductless mini-split outdoor unit mounted beside a house" loading="lazy" width="1400" height="1376"><figcaption>Ductless mini-split</figcaption></figure>
+      <figure class="tall"><img src="images/photos/airhandler.jpg" alt="Gas furnace with central AC coil and new ductwork in a basement" loading="lazy" width="1027" height="1400"><figcaption>Gas furnace and central AC</figcaption></figure>
+      <figure style="grid-column:span 2"><img src="images/photos/ac-service.jpg" alt="Air conditioner with refrigerant gauges connected during service" loading="lazy" width="1375" height="1400" style="object-position:50% 40%"><figcaption>AC service and refrigerant check</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About Klimate Control</h2>
+      <p>Klimate Control is owned and run by Keith Linde, an HVAC technician with 21 years of experience. When you call, you talk to Keith, and Keith is the one who shows up to do the work.</p>
+      <p>He holds EPA Universal certification for handling refrigerants. Over two decades he has worked on nearly every kind of home comfort system: gas furnaces, oil burners, hot water and steam boilers, heat pumps, geothermal, ductless mini-splits, central air and water heaters.</p>
+      <p>Klimate Control is a registered Pennsylvania home improvement contractor, #PA232316.</p>
+      <p class="sign">Keith Linde, owner</p>
+    </div>
+    <figure>
+      <img src="images/photos/truck.jpg" alt="Klimate Control service van" loading="lazy" width="1800" height="1181" style="object-position:35% 50%">
+      <figcaption>Look for the white Klimate Control van.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band area" id="area">
+  <div class="wrap">
+    <div>
+      <h2>Service area</h2>
+      <p>Based in East Greenville, we serve homes across Montgomery County, Upper Bucks County and Lehigh County. If your town isn't listed, text and ask.</p>
+    </div>
+    <ul class="towns" id="towns"></ul>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Request service</h2>
+      <p>Texting is the fastest way to reach us. You can also call, or send the form and we'll get back to you the same business day.</p>
+      <a class="big" href="sms:+12158138345">(215) 813-8345</a>
+      <div class="ctas" style="display:flex;gap:12px;flex-wrap:wrap;margin:-12px 0 28px"><a class="btn solid" href="sms:+12158138345">Text us</a><a class="btn line" href="tel:+12158138345">Call</a></div>
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:keithlinde@klimatecontrols.com">keithlinde@klimatecontrols.com</a></dd>
+        <dt>Hours</dt><dd>Monday to Friday, 7 AM to 6 PM</dd>
+        <dt>Instagram</dt><dd><a href="https://instagram.com/klimatecontrolllc">@klimatecontrolllc</a></dd>
+        <dt>Location</dt><dd>East Greenville, PA 18041</dd>
+      </dl>
+    </div>
+    <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <fieldset class="full">
+        <legend>What do you need?</legend>
+        <label class="choice"><input type="radio" name="request" value="Repair" id="r-repair" checked> A repair</label>
+        <label class="choice"><input type="radio" name="request" value="Install quote" id="r-install"> An install quote</label>
+        <label class="choice"><input type="radio" name="request" value="Maintenance" id="r-maint"> Maintenance</label>
+      </fieldset>
+      <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
+      <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+      <label>Zip code<input id="f-zip" name="zip" inputmode="numeric" autocomplete="postal-code" required></label>
+      <label class="full">Type of system
+        <select id="f-sys" name="system">
+          <option>Not sure</option>
+          <option>Gas furnace</option><option>Oil heat</option><option>Boiler</option><option>Heat pump</option>
+          <option>Geothermal</option><option>Ductless mini-split</option><option>Central AC</option>
+          <option>Water heater</option>
+        </select>
+      </label>
+      <label class="full">Details<textarea id="f-msg" name="message" placeholder="What's happening, and when is a good time for a visit?"></textarea></label>
+      <div class="full" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+        <button class="btn solid" type="submit">Send request</button>
+        <p id="status" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>KLimate Control LLC</b><br>East Greenville, PA 18041<br>PA HIC #PA232316</div>
+    <div><a href="tel:+12158138345">(215) 813-8345</a><br><a href="mailto:keithlinde@klimatecontrols.com">keithlinde@klimatecontrols.com</a></div>
+    <div>© 2026 Klimate Control</div>
+  </div>
+</footer>
+
+<script>
+{
+  const sys=[
+    ['Gas furnaces','High-efficiency furnace repair, replacement and venting.'],
+    ['Oil heat','Oil burner service, cleanings and oil-fired equipment replacement.'],
+    ['Boilers','Hot water and steam boilers, repairs through full replacement.'],
+    ['Heat pumps','Air-source heat pumps for year-round heating and cooling.'],
+    ['Geothermal','Ground-source systems installed and serviced.'],
+    ['Ductless mini-splits','Single and multi-zone systems for any room or addition.'],
+    ['Central air','AC repair, refrigerant work and new condenser installs.'],
+    ['Water heaters','Tank and tankless, gas and electric.']
+  ];
+  document.getElementById('sys').innerHTML=sys.map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+  const towns=['East Greenville','Pennsburg','Red Hill','Green Lane','Schwenksville','Harleysville','Souderton','Telford','Lansdale','Collegeville','Gilbertsville','Pottstown','Norristown','King of Prussia','Quakertown','Perkasie','Sellersville','Trumbauersville','Coopersburg','Emmaus','Macungie','Allentown','Whitehall','Breinigsville'];
+  document.getElementById('towns').innerHTML=towns.map(t=>`<li>${t}</li>`).join('');
+
+  const form=document.getElementById('form'),status=document.getElementById('status');
+  const pick={repair:'r-repair',install:'r-install'};
+  for(const a of document.querySelectorAll('[data-need]'))a.addEventListener('click',()=>{const r=document.getElementById(pick[a.dataset.need]);if(r)r.checked=true});
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(form.action.includes('YOUR_FORM_ID')){status.textContent='The form is not connected yet, so nothing was sent. Please call or text.';return}
+    status.textContent='Sending...';
+    try{
+      const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+      if(r.ok){form.reset();status.textContent='Request sent. We will be in touch soon.'}
+      else status.textContent='The request did not go through. Please call or text (215) 813-8345.';
+    }catch{status.textContent='The request did not go through. Please call or text (215) 813-8345.'}
+  });
+}
+</script>
+</body>
+</html>
